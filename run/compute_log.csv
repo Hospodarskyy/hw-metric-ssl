@@ -1,0 +1,95 @@
+run_name,purpose,gpu,minutes
+search_B1_lr3e-05,E0 baseline,Tesla T4,2.369
+search_B1_lr0.0001,E0 baseline,Tesla T4,2.425
+B1_cross_entropy,E0 baseline,Tesla T4,4.836
+search_E1_simclr_lr1e-05,E1 SSL,Tesla T4,3.871
+search_E1_simclr_lr0.0001,E1 SSL,Tesla T4,3.869
+E1_simclr,E1 SSL,Tesla T4,23.231
+search_E1_vicreg_lr1e-05,E1 SSL,Tesla T4,4.015
+search_E1_vicreg_lr0.0001,E1 SSL,Tesla T4,4.013
+E1_vicreg,E1 SSL,Tesla T4,24.069
+search_E2_multi_similarity_imagenet_lr3e-05_lam0.5,E2 search,Tesla T4,2.432
+search_E2_multi_similarity_imagenet_lr3e-05_lam0.7,E2 search,Tesla T4,2.426
+search_E2_multi_similarity_imagenet_lr0.0001_lam0.5,E2 search,Tesla T4,2.418
+search_E2_multi_similarity_imagenet_lr0.0001_lam0.7,E2 search,Tesla T4,2.424
+search_E2_multi_similarity_ssl-vicreg_lr3e-05_lam0.5,E2 search,Tesla T4,2.422
+search_E2_multi_similarity_ssl-vicreg_lr3e-05_lam0.7,E2 search,Tesla T4,2.424
+search_E2_multi_similarity_ssl-vicreg_lr0.0001_lam0.5,E2 search,Tesla T4,2.418
+search_E2_multi_similarity_ssl-vicreg_lr0.0001_lam0.7,E2 search,Tesla T4,2.421
+search_E2_arcface_imagenet_lr3e-05_margin0.2,E2 search,Tesla T4,2.432
+search_E2_arcface_imagenet_lr3e-05_margin0.4,E2 search,Tesla T4,2.432
+search_E2_arcface_imagenet_lr0.0001_margin0.2,E2 search,Tesla T4,2.425
+search_E2_arcface_imagenet_lr0.0001_margin0.4,E2 search,Tesla T4,2.424
+search_E2_arcface_ssl-vicreg_lr3e-05_margin0.2,E2 search,Tesla T4,2.429
+search_E2_arcface_ssl-vicreg_lr3e-05_margin0.4,E2 search,Tesla T4,2.429
+search_E2_arcface_ssl-vicreg_lr0.0001_margin0.2,E2 search,Tesla T4,2.422
+search_E2_arcface_ssl-vicreg_lr0.0001_margin0.4,E2 search,Tesla T4,2.428
+E2_multi_similarity_imagenet_s0,E2 final,Tesla T4,4.857
+E2_multi_similarity_imagenet_s1,E2 final,Tesla T4,4.855
+E2_multi_similarity_imagenet_s2,E2 final,Tesla T4,4.851
+E2_multi_similarity_ssl-vicreg_s0,E2 final,Tesla T4,4.868
+E2_multi_similarity_ssl-vicreg_s1,E2 final,Tesla T4,4.873
+E2_multi_similarity_ssl-vicreg_s2,E2 final,Tesla T4,4.866
+E2_arcface_imagenet_s0,E2 final,Tesla T4,4.868
+E2_arcface_imagenet_s1,E2 final,Tesla T4,4.868
+E2_arcface_imagenet_s2,E2 final,Tesla T4,4.856
+E2_arcface_ssl-vicreg_s0,E2 final,Tesla T4,4.858
+E2_arcface_ssl-vicreg_s1,E2 final,Tesla T4,4.863
+E2_arcface_ssl-vicreg_s2,E2 final,Tesla T4,4.864
+E3_multi_similarity_imagenet_f0.3_s0,E3 label efficiency,Tesla T4,4.853
+E3_multi_similarity_imagenet_f0.3_s1,E3 label efficiency,Tesla T4,4.844
+E3_multi_similarity_imagenet_f0.3_s2,E3 label efficiency,Tesla T4,4.840
+E3_multi_similarity_ssl-vicreg_f0.3_s0,E3 label efficiency,Tesla T4,4.831
+E3_multi_similarity_ssl-vicreg_f0.3_s1,E3 label efficiency,Tesla T4,4.843
+E3_multi_similarity_ssl-vicreg_f0.3_s2,E3 label efficiency,Tesla T4,4.838
+E3_multi_similarity_imagenet_f0.1_s0,E3 label efficiency,Tesla T4,4.800
+E3_multi_similarity_imagenet_f0.1_s1,E3 label efficiency,Tesla T4,4.804
+E3_multi_similarity_imagenet_f0.1_s2,E3 label efficiency,Tesla T4,4.804
+E3_multi_similarity_ssl-vicreg_f0.1_s0,E3 label efficiency,Tesla T4,4.787
+E3_multi_similarity_ssl-vicreg_f0.1_s1,E3 label efficiency,Tesla T4,4.784
+E3_multi_similarity_ssl-vicreg_f0.1_s2,E3 label efficiency,Tesla T4,4.787
+E5_jitter0.0_s0,E5 color jitter,Tesla T4,3.422
+E5_jitter0.0_s1,E5 color jitter,Tesla T4,3.412
+E5_jitter0.5_s0,E5 color jitter,Tesla T4,3.857
+E5_jitter0.5_s1,E5 color jitter,Tesla T4,3.859
+E5_jitter1.0_s0,E5 color jitter,Tesla T4,3.864
+E5_jitter1.0_s1,E5 color jitter,Tesla T4,3.856
+search_E1_simclr_fixed_lr1e-05,E1 SSL,Tesla T4,1.531
+search_E1_simclr_fixed_lr3e-05,E1 SSL,Tesla T4,1.600
+search_E1_simclr_fixed_lr0.0001,E1 SSL,Tesla T4,1.592
+E1_simclr_fixed,E1 SSL,Tesla T4,9.562
+search_E1_vicreg_fixed_lr1e-05,E1 SSL,Tesla T4,1.752
+search_E1_vicreg_fixed_lr3e-05,E1 SSL,Tesla T4,1.753
+search_E1_vicreg_fixed_lr0.0001,E1 SSL,Tesla T4,1.754
+E1_vicreg_fixed,E1 SSL,Tesla T4,10.497
+search_E2_multi_similarity_ssl-vicreg_fixed_lr3e-05_lam0.5,E2 search,Tesla T4,2.326
+search_E2_multi_similarity_ssl-vicreg_fixed_lr3e-05_lam0.7,E2 search,Tesla T4,2.326
+search_E2_multi_similarity_ssl-vicreg_fixed_lr0.0001_lam0.5,E2 search,Tesla T4,2.318
+search_E2_multi_similarity_ssl-vicreg_fixed_lr0.0001_lam0.7,E2 search,Tesla T4,2.321
+search_E2_arcface_ssl-vicreg_fixed_lr3e-05_margin0.2,E2 search,Tesla T4,2.332
+search_E2_arcface_ssl-vicreg_fixed_lr3e-05_margin0.4,E2 search,Tesla T4,2.326
+search_E2_arcface_ssl-vicreg_fixed_lr0.0001_margin0.2,E2 search,Tesla T4,2.321
+search_E2_arcface_ssl-vicreg_fixed_lr0.0001_margin0.4,E2 search,Tesla T4,2.307
+E2_multi_similarity_ssl-vicreg_fixed_s0,E2 final,Tesla T4,4.640
+E2_multi_similarity_ssl-vicreg_fixed_s1,E2 final,Tesla T4,4.636
+E2_multi_similarity_ssl-vicreg_fixed_s2,E2 final,Tesla T4,4.639
+E2_arcface_ssl-vicreg_fixed_s0,E2 final,Tesla T4,4.641
+E2_arcface_ssl-vicreg_fixed_s1,E2 final,Tesla T4,4.647
+E2_arcface_ssl-vicreg_fixed_s2,E2 final,Tesla T4,4.647
+E3_multi_similarity_ssl-vicreg_fixed_f0.3_s0,E3 label efficiency,Tesla T4,4.637
+E3_multi_similarity_ssl-vicreg_fixed_f0.3_s1,E3 label efficiency,Tesla T4,4.635
+E3_multi_similarity_ssl-vicreg_fixed_f0.3_s2,E3 label efficiency,Tesla T4,4.637
+E3_multi_similarity_ssl-vicreg_fixed_f0.1_s0,E3 label efficiency,Tesla T4,4.595
+E3_multi_similarity_ssl-vicreg_fixed_f0.1_s1,E3 label efficiency,Tesla T4,4.593
+E3_multi_similarity_ssl-vicreg_fixed_f0.1_s2,E3 label efficiency,Tesla T4,4.596
+E5_final_setup_s0,E5 SSL ablation,Tesla T4,1.565
+E5_final_setup_s1,E5 SSL ablation,Tesla T4,1.555
+E5_strong_augmentations_s0,E5 SSL ablation,Tesla T4,1.907
+E5_strong_augmentations_s1,E5 SSL ablation,Tesla T4,1.907
+E5_whole_network_trained_s0,E5 SSL ablation,Tesla T4,2.855
+E5_whole_network_trained_s1,E5 SSL ablation,Tesla T4,2.852
+E5_BatchNorm_statistics_updated_s0,E5 SSL ablation,Tesla T4,1.562
+E5_BatchNorm_statistics_updated_s1,E5 SSL ablation,Tesla T4,1.559
+E5_all_three_reverted_s0,E5 SSL ablation,Tesla T4,3.215
+E5_all_three_reverted_s1,E5 SSL ablation,Tesla T4,3.209
+ablation_transductive,bonus transductive,Tesla T4,20.096

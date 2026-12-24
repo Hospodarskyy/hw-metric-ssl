@@ -1,0 +1,9 @@
+run/checkpoints/search_*
+run/checkpoints/best_model.pt
+data/
+smoke/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.crdownload
+ 
